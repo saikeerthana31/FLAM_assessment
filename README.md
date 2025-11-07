@@ -13,7 +13,6 @@ Vanilla JS + HTML5 Canvas real-time collaborative drawing app using Socket.io.
 - Cursor presence for other users
 - Brush / Eraser / color / width
 - Global Undo / Redo (server-managed op-log)
-- No frameworks; plain JS canvas
 
 ## Known limitations
 - Undo/redo is operation-based and pops most recent non-undone op globally (simple global semantics).
